@@ -12,7 +12,6 @@ aws-cli = { version = "latest" }
 cargo-binstall = { version = "latest" }
 "cargo:cargo-update" = { version = "latest" }
 "cargo:cargo-machete" = { version = "latest" }
-"cargo:cargo-make" = { version = "latest" }
 "cargo:sccache" = { version = "latest" }
 "cargo:bat" = { version = "latest" }
 "cargo:bottom" = { version = "latest" }
@@ -30,4 +29,5 @@ fastfetch = { version = "latest" }
 fzf = { version = "latest" }
 gping = { version = "latest" }
 jq = { version = "latest" }
+just = { version = "latest" }
 yazi = { version = "latest" }
