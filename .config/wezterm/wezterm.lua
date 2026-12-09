@@ -133,6 +133,10 @@ if wezterm.target_triple:find("msvc") then
         },
         {
             label = "NuShell",
+            args = { "nu", "-l" }
+        },
+        {
+            label = "NuShell Dev",
             args = {
                 "pwsh.exe",
                 "-NoLogo",
