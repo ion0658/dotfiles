@@ -27,7 +27,9 @@ return {
                 -- yaml
                 "yamlls",
                 -- toml
-                "taplo"
+                "tombi",
+                -- just
+                "just"
             }
         },
     },
@@ -38,4 +40,3 @@ return {
         "jay-babu/mason-nvim-dap.nvim",
     },
 }
-
